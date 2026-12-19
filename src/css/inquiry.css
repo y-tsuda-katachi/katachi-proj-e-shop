@@ -1,0 +1,53 @@
+.inquiry-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 20px;
+}
+.inquiry-form label {
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.required {
+  padding: 2px 6px;
+  border-radius: 8px;
+  background: #fff0e5;
+  color: #d96324;
+  font-size: 10px;
+}
+.inquiry-form input,
+.inquiry-form textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #dce5e9;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 14px;
+}
+.inquiry-form input:focus,
+.inquiry-form textarea:focus {
+  border-color: #8fd5ee;
+  outline: 3px solid #8fd5ee44;
+}
+.inquiry-form textarea {
+  resize: vertical;
+}
+.inquiry-form button {
+  margin-top: 5px;
+}
+.form-message {
+  min-height: 1.5em;
+  margin: 4px 0 0;
+  color: #a94222;
+  font-size: 12px;
+}
+.form-message.success {
+  color: #28724d;
+}
+.form-note {
+  margin: 0;
+  color: #657482;
+  font-size: 11px;
+}

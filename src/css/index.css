@@ -1,0 +1,62 @@
+/* トップページの紹介 */
+.intro {
+  padding-top: 58px;
+  padding-bottom: 48px;
+}
+.intro h2 {
+  color: #293746;
+}
+.service-preview {
+  padding: 32px 28px;
+  border-radius: 18px;
+  background: #e8f7fc;
+}
+.service-preview .button {
+  margin-top: 5px;
+}
+.news {
+  padding-top: 48px;
+  padding-bottom: 55px;
+}
+.news-list {
+  padding: 0;
+  margin: 14px 0 0;
+  list-style: none;
+  border-top: 1px solid #e6edf0;
+}
+.news-list li {
+  display: flex;
+  gap: 20px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e6edf0;
+  font-size: 12px;
+}
+.news-list time {
+  flex: 0 0 90px;
+  color: #657482;
+}
+.contact-banner {
+  padding: 30px 20px;
+  background: #fff3e8;
+  text-align: center;
+}
+.contact-banner p {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 700;
+}
+@media (max-width: 600px) {
+  .intro {
+    padding-top: 39px;
+  }
+  .service-preview {
+    padding: 25px 20px;
+  }
+  .news-list li {
+    flex-direction: column;
+    gap: 3px;
+  }
+  .news-list time {
+    flex-basis: auto;
+  }
+}

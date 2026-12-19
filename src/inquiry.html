@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ja">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="かたち e-商店へのお問い合わせはこちらから。">
+  <title>お問い合わせ | かたち e-商店</title>
+  <link rel="icon" href="../img/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/inquiry.css">
+  <script src="js/script.js" defer></script>
+  <script src="js/inquiry.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">
+        <img class="logo-image" src="../img/logo.svg" alt="">
+        <span>かたち <b>e-商店</b><small><span data-placeholder></span></small></span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開く">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+        <a href="index.html">トップ</a>
+        <a href="service.html">サービス</a>
+        <a href="about.html">私たちについて</a>
+        <a href="access.html">アクセス</a>
+        <a class="nav-contact current" href="inquiry.html">お問い合わせ <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">INQUIRY</p>
+      <h1>お問い合わせ</h1>
+      <p><span data-placeholder></span></p>
+    </section>
+    <section class="section page-content">
+      <p><span data-placeholder></span></p>
+      <form class="inquiry-form" id="inquiry-form" novalidate>
+        <label for="name">お名前 <span class="required">必須</span></label>
+        <input id="name" name="name" autocomplete="name" required>
+        <label for="email">メールアドレス <span class="required">必須</span></label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="topic">お問い合わせ内容 <span class="required">必須</span>
+        </label>
+        <textarea id="topic" name="topic" rows="5" required></textarea>
+        <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        <button class="button button-primary" type="submit">
+          入力内容を送信する <span aria-hidden="true">→</span>
+        </button>
+        <p class="form-note">※<span data-placeholder></span></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="logo footer-logo" href="index.html">
+      <img class="logo-image" src="../img/logo.svg" alt="">
+      <span>かたち <b>e-商店</b><small><span data-placeholder></span></small></span>
+    </a>
+    <nav aria-label="フッターナビゲーション">
+      <a href="service.html">サービス</a>
+      <a href="about.html">私たちについて</a>
+      <a href="access.html">アクセス</a>
+      <a href="inquiry.html">お問い合わせ</a>
+    </nav>
+    <small class="copyright">© 2026 かたち e-商店</small>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,17 @@
+.values {
+  margin-top: 22px;
+}
+.values .info-card {
+  margin: 12px 0;
+}
+.values h3 {
+  margin-bottom: 4px;
+}
+.value-icon {
+  position: absolute;
+  top: 13px;
+  left: 17px;
+  color: #f5823b;
+  font-size: 26px;
+  font-weight: 800;
+}

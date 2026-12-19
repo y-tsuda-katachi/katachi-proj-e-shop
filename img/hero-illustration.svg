@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-labelledby="title">
+  <title id="title">かたち e-商店 メインビジュアル</title>
+  <circle cx="235" cy="150" r="112" fill="#a5e1f3"/>
+  <path d="M322 30v35m-17-18h35m-30-12 25 25m0-25-25 25" stroke="#f5823b" stroke-linecap="round" stroke-width="8"/>
+  <path d="m58 202 15 26 30 5-22 21 5 30-28-14-27 14 5-30-22-21 30-5z" fill="#f5bd50"/>
+  <g transform="rotate(-7 215 180)">
+    <rect x="135" y="111" width="160" height="137" rx="22" fill="#fff"/>
+    <path d="M154 126h122v103H154z" fill="#f5823b"/>
+    <path d="M180 126V97q0-22 22-22t22 22v29" fill="none" stroke="#f5823b" stroke-width="17"/>
+    <text x="215" y="197" fill="#fff" font-family="sans-serif" font-size="58" font-weight="700" text-anchor="middle">か</text>
+  </g>
+  <circle cx="96" cy="100" r="15" fill="#f5bd50"/><circle cx="322" cy="254" r="11" fill="#f5823b"/>
+</svg>
