@@ -99,7 +99,7 @@ a {
 
 /* トップページのメインビジュアル */
 .hero {
-  background-image: url("../../img/hero-awning.svg");
+  background-image: url("../img/hero-awning.svg");
   background-position: top center;
   background-repeat: repeat-x;
   background-size: 240px 82px;
